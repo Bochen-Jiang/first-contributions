@@ -1,4 +1,5 @@
 # Contributors
+- [Mahanthesh S](https://github.com/Mahi2708)
 - [Marni Pawan Veer Sai](https://github.com/Pawan82003)
 - [Mayen Akech](https://github.com/Mayen007)
 - [Rafael Severo](https://github.com/rafaeumesmo) 
@@ -6,6 +7,7 @@
 - [Pedro Bizachi](https://github.com/PedroBizachi) - Greetings from Brazil!
 - [Raj Gajjar](https://github.com/RajGajjar-01)
 - [TJ Lucht](https://github.com/GoldenEntertainment) - I Like Watching Youtube Videos, I also Like making Games And apps
+- [PrimEverDream](https://github.com/PrimEverDream) - Same as TJ Lucht
 - [Amit Mavinakatti] (https://github.com/Amit-Mavinakatti)
 - [Abdul Rafique](https://github.com/abdul-rafique)
 - [Priyanshujindal](https://github.com/Priyanshujindal)
@@ -14,6 +16,7 @@
 - [Krrishray](https://github.com/krrishray)
 - [Abhishek Rawat][https://github.com/Abhishek2rawat]
 - [Surya Prakash Sharma][https://github.com/suryaprkash778-dot]
+- [Siddharth Chaudhary][https://github.com/SidChaudhary7]
 - [rryyqn](https://github.com/rryyqn)
 - [Jessica Thomas](https://github.com/jmt713)
 - [b1tranger](https://github.com/b1tranger)
